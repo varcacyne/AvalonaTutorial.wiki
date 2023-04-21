@@ -1,0 +1,1 @@
+Replicating the YouLean AudioMeter, used for learning Avalonia UI
